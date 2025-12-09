@@ -1,6 +1,6 @@
 ## [Unreleased]
 
-## [0.1.1] - 2025-12-09
+## [0.1.2] - 2025-12-09
 
 ### Fixed
 - Fixed Decolecta provider field mapping to match actual API response format
