@@ -1,5 +1,12 @@
 ## [Unreleased]
 
+## [0.1.1] - 2025-12-09
+
+### Fixed
+- Fixed Decolecta provider field mapping to match actual API response format
+- Updated field names: `document_number`, `first_name`, `first_last_name`, `second_last_name`
+- Provider now correctly parses Decolecta API responses
+
 ## [0.1.0] - 2025-11-28
 
 ### Added

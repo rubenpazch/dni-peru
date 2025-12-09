@@ -24,10 +24,11 @@ RSpec.describe DniPeru::Providers::Decolecta do
     context "when API returns success" do
       let(:api_response) do
         {
-          numeroDocumento: "12345678",
-          nombres: "JUAN CARLOS",
-          apellidoPaterno: "PEREZ",
-          apellidoMaterno: "GARCIA"
+          document_number: "12345678",
+          first_name: "JUAN CARLOS",
+          first_last_name: "PEREZ",
+          second_last_name: "GARCIA",
+          full_name: "PEREZ GARCIA JUAN CARLOS"
         }
       end
 

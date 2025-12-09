@@ -21,10 +21,10 @@ module DniPeru
 
       def normalize_data(data)
         {
-          dni: data[:numeroDocumento] || data[:numero_documento],
-          nombres: data[:nombres],
-          apellido_paterno: data[:apellidoPaterno] || data[:apellido_paterno],
-          apellido_materno: data[:apellidoMaterno] || data[:apellido_materno]
+          dni: data[:document_number] || data[:numeroDocumento] || data[:numero_documento],
+          nombres: data[:first_name] || data[:nombres],
+          apellido_paterno: data[:first_last_name] || data[:apellidoPaterno] || data[:apellido_paterno],
+          apellido_materno: data[:second_last_name] || data[:apellidoMaterno] || data[:apellido_materno]
         }
       end
     end
